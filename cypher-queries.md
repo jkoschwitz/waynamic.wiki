@@ -5,7 +5,7 @@
     MATCH (user)-[r:like]->(picture:Picture)-[:tag]->(tag)
     RETURN user, picture,tag``
 
-## queries that will return lists with statistical data
+## queries that return lists with statistical data
 
     // pictures sorted by tag-count
     MATCH (p:Picture) WITH p LIMIT 1000
