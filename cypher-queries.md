@@ -1,6 +1,6 @@
 # queries to show the graph structure
 
-`// match interests of some users + meta
+`// match interests of some users + meta<br />
 MATCH (user:User) WITH user LIMIT 5
 MATCH (user)-[r:like]->(picture:Picture)-[:tag]->(tag)
 RETURN user, picture,tag` 
