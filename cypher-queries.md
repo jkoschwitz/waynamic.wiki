@@ -1,9 +1,10 @@
 ## queries to show the graph structure
 
-    // match interests of some users + meta
-    MATCH (user:User) WITH user LIMIT 5
+    // 3 users likes/dislikes + tags
+    MATCH (user:User) WITH user LIMIT 3
     MATCH (user)-[r:like]->(picture:Picture)-[:tag]->(tag)
-    RETURN user, picture,tag``
+    RETURN user, picture,tag
+
 
 ## queries that return lists with statistical data
 
